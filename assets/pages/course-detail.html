@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Detail</title>
+
+    <!-- intltelinput css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css"
+    />
+
+    <!-- Fancy box css -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.css"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <!-- Site favicon -->
+    <link rel="shortcut icon" href="/assets/images/logo.svg" />
+
+    <!-- Glider min css -->
+    <link rel="stylesheet" href="/assets/css/glider.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+
+    <!-- Responsive css -->
+    <link rel="stylesheet" href="/assets/css/responsive.css" />
+  </head>
+  <body>
+    <div class="container-bg">
+      <div class="container">
+        <div class="top-bar-wrapper">
+          <div class="top-bar-left">
+            <div class="contact-item">
+              <img
+                src="/assets/images/top-bar/envelope-simple.svg"
+                alt="image"
+              />
+              <a href="#">spetsialist.uz@gmail.com</a>
+            </div>
+            <div class="divider">|</div>
+            <div class="contact-item">
+              <img src="/assets/images/top-bar/phone.svg" alt="image" />
+              <a href="tel:+998977009217">+998 97 700 92 17</a>
+            </div>
+            <div class="divider">|</div>
+            <div class="contact-item">
+              <img src="/assets/images/top-bar/phone.svg" alt="image" />
+              <a href="tel:+998997009217">+998 99 700 92 17</a>
+            </div>
+          </div>
+
+          <div class="top-bar-right">
+            <div class="social-wrapper">
+              <p class="social-title">Мы в социальных сетях:</p>
+              <ul class="social-list">
+                <li class="social-item">
+                  <a href="https://webline.uz/" target="_blank">
+                    <img
+                      src="/assets/images/top-bar/instagram-logo.svg"
+                      alt="Isntagram"
+                    />
+                  </a>
+                </li>
+                <li class="social-item">
+                  <a href="https://webline.uz/" target="_blank">
+                    <img
+                      src="/assets/images/top-bar/telegram-logo.svg"
+                      alt="Telegram"
+                    />
+                  </a>
+                </li>
+                <li class="social-item">
+                  <a href="https://webline.uz/" target="_blank">
+                    <img
+                      src="/assets/images/top-bar/youtube-logo.svg"
+                      alt="YouTube"
+                    />
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="divider">|</div>
+
+            <div class="language-wrapper">
+              <div class="dropdown">
+                <a
+                  class="btn dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Русский
+                </a>
+
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">English</a></li>
+                  <li><a class="dropdown-item" href="#">Uzbek</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header>
+      <div class="container">
+        <div class="header-wrapper-default">
+          <nav class="navbar-wrapper">
+            <div class="navbar-logo-wrapper">
+              <a href="/index.html">
+                <img src="/assets/images/logo-black.svg" alt="logo" />
+              </a>
+            </div>
+
+            <div class="navbar-menu-wrapper" id="nav-menu">
+              <ul class="navbar-menu-list">
+                <li class="navbar-menu-item">
+                  <a href="/assets/pages/about-us.html">О нас</a>
+                </li>
+                <li class="navbar-menu-item">
+                  <a href="/assets/pages/course.html">Курсы</a>
+                </li>
+                <li class="navbar-menu-item">
+                  <a href="/assets/pages/testimonials.html">Отзывы</a>
+                </li>
+                <li class="navbar-menu-item">
+                  <a href="/assets/pages/sertificates.html">Сертификаты</a>
+                </li>
+                <li class="navbar-menu-item">
+                  <a href="/assets/pages/team.html">Команда</a>
+                </li>
+                <li class="navbar-menu-item">
+                  <a href="/assets/pages/contacts.html">Контакты</a>
+                </li>
+              </ul>
+              <div class="navbar-contact-wrapper d-block d-xl-none">
+                <button class="btn contact-btn" id="contact-btn">
+                  Свяжитесь с нами
+                </button>
+              </div>
+            </div>
+            <div class="navbar-contact-wrapper d-none d-xl-block">
+              <button class="btn contact-btn" id="contact-btn">
+                Свяжитесь с нами
+              </button>
+            </div>
+
+            <!-- Бургер-кнопка -->
+            <button
+              class="navbar-toggler d-xl-none"
+              type="button"
+              id="burger-btn"
+              aria-label="Toggle navigation"
+            >
+              <span class="burger-line"></span>
+              <span class="burger-line"></span>
+              <span class="burger-line"></span>
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="container">
+          <div class="course-detail-wrapper">
+            <div class="course-detail-left">
+              <div class="course-detail-header">
+                <h3>Туроператор TURBO IN</h3>
+                <div class="course-features">
+                  <span class="feature-badge">5 Занятии</span>
+                  <span class="feature-badge">по 3 часа</span>
+                  <span class="feature-badge">Экзамен</span>
+                  <span class="feature-badge">Сертификат</span>
+                </div>
+              </div>
+
+              <div class="mentors-wrapper">
+                <p>Менторы</p>
+                <div class="course-instructors">
+                  <div class="instructor-avatars">
+                    <img
+                      src="/assets/images/social-prof/ellipse-2.png"
+                      alt="Instructor"
+                    />
+                    <img
+                      src="/assets/images/social-prof/ellipse-3.png"
+                      alt="Instructor"
+                    />
+                    <img
+                      src="/assets/images/social-prof/ellipse-4.png"
+                      alt="Instructor"
+                    />
+                    <img
+                      src="/assets/images/social-prof/ellipse-6.png"
+                      alt="Instructor"
+                    />
+                  </div>
+                  <div class="instructor-names">
+                    <p>Наталья Венопу</p>
+                    <span>еще 4 ментора</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="checkout-btn">
+                <a href="/assets/pages/payment.html">Записаться на курс</a>
+              </div>
+            </div>
+
+            <div class="course-detail-right">
+              <p>Гарантированное трудоустройство</p>
+              <img src="/assets/images/banner/course-detail.png" alt="image" />
+              <img
+                src="/assets/images/vector/Vector-course-detail.png"
+                alt="image"
+                class="course-vector"
+              />
+            </div>
+          </div>
+
+          <div class="course-banner-info-title">
+            <h3>
+              <span>«ТУРОПЕРАТОР TURBO IN» </span>
+              оффлайн START! Туроператор на русс. яз. – Август. Новая профессия
+              за 1 неделю + гарантированное трудоустройство. Станьте экспертом в
+              приеме туристов в Узбекистане и создайте успешную DMC компанию!
+              Наш новый курс — это именно то, что вам нужно для достижения
+              успеха в туристическом бизнесе. Мы собрали всю необходимую
+              информацию и практические знания, чтобы вы могли создавать
+              уникальные туры по одной из самых интересных стран Центральной
+              Азии
+            </h3>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="accordion-box">
+          <div class="container">
+            <h4 class="accordion-header-title">Модули и уроки</h4>
+            <div class="accordion-wrapper">
+              <div class="accordion-container">
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="true"
+                        aria-controls="collapseOne"
+                      >
+                        1.Ознакомление
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo"
+                      >
+                        2.Регистрация бизнеса
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseTwo"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree"
+                        aria-expanded="false"
+                        aria-controls="collapseThree"
+                      >
+                        3.Определение ниши
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseThree"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour"
+                        aria-expanded="false"
+                        aria-controls="collapseFour"
+                      >
+                        4.Работа с туроператорами
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseFour"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseFive"
+                        aria-expanded="false"
+                        aria-controls="collapseFive"
+                      >
+                        5.Бронирование туров
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseFive"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseSix"
+                        aria-expanded="false"
+                        aria-controls="collapseSix"
+                      >
+                        6.Форс-мажоры
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseSix"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseSeven"
+                        aria-expanded="false"
+                        aria-controls="collapseSeven"
+                      >
+                        7. Тестирование
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseSeven"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul>
+                          <li>Вступительный урок</li>
+                          <li>Как работают турфирмы</li>
+                          <li>О туроператорах</li>
+                          <li>Список направлении</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pricee-wrapper">
+                <div class="price-top">
+                  <h5>Оплатить за курс</h5>
+                  <div class="price-info">
+                    <div class="item">
+                      <p>Дата начала</p>
+                      <span>01.01.2025</span>
+                    </div>
+                    <div class="item">
+                      <p>Длительность</p>
+                      <span>14 уроков</span>
+                    </div>
+                    <div class="item">
+                      <p>Скидка</p>
+                      <span>-300,000 сум</span>
+                    </div>
+                    <div class="item">
+                      <p>Стоимость</p>
+                      <span>1,390,000 сум</span>
+                    </div>
+                    <div class="item">
+                      <span>Итого</span>
+                      <span>1,090,000 сум</span>
+                    </div>
+                  </div>
+                  <a href="/assets/pages/payment.html" class="btn pay-btn"
+                    >Перейти к оплате</a
+                  >
+                </div>
+
+                <div class="price-bottom">
+                  <h5>Не можете определиться какой курс вам подойдет?</h5>
+                  <p>
+                    Закажите обратный звонок и мы подберем для вас наилучший
+                    вариант!
+                  </p>
+                  <a
+                    href="/assets/pages/contacts.html"
+                    class="btn call-back-btn"
+                    >Обратный звонок</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="container">
+            <div class="course-detail-info-wrapper">
+              <h2>Чем наш курс отличается от аналогичных?</h2>
+              <div class="course-detail-info">
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    Мы - единственный учебный центр в Узбекистане, предлагающий
+                    ПРАКТИКУ во время обучения в реальном тур агентстве
+                  </p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    Наш курс был создан действующим тур оператором в Узбекистане
+                  </p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    У вас есть возможность получить первый заработок еще во
+                    время обучения
+                  </p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    Мы убрали из программы все лишнее, что не принесет вам
+                    реальной пользы! Осталась сама суть работы!
+                  </p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    Наши преподаватели - специалисты, долго работающие в туризме
+                  </p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>Берем человека с «нуля» и ведем до РЕЗУЛЬТАТА</p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    Наши преподаватели - специалисты, долго работающие в туризме
+                  </p>
+                </div>
+                <div class="item">
+                  <img src="/assets/images/check-circle.svg" alt="img" />
+                  <p>
+                    На сегодняшний день на рынке труда существует острая
+                    нехватка специалистов с опытом работы в сфере туризма, и ни
+                    один учебный центр страны, кроме нашего, не включает в
+                    обучение ПРАКТИКУ в реальном тур агентстве!
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="course-glider-wrapper">
+            <div class="glider-wrapper">
+              <div class="glider-header">
+                <h3>Как проходят уроки</h3>
+              </div>
+
+              <div class="glider-contain">
+                <div class="course-detail glider">
+                  <div class="glider-item">
+                    <img src="/assets/images/course-detail/1.png" alt="img" />
+                  </div>
+
+                  <div class="glider-item">
+                    <img src="/assets/images/course-detail/2.png" alt="img" />
+                  </div>
+
+                  <div class="glider-item">
+                    <img src="/assets/images/course-detail/3.png" alt="img" />
+                  </div>
+
+                  <div class="glider-item">
+                    <img src="/assets/images/course-detail/4.png" alt="img" />
+                  </div>
+
+                  <div class="glider-item">
+                    <img src="/assets/images/sertificates/2.jpg" alt="img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-wrapper">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3 mt-5">
+              <div class="footer-item">
+                <div class="footer-logo">
+                  <a href="/index.html">
+                    <img src="/assets/images/logo.svg" alt="img" />
+                  </a>
+                </div>
+                <ul>
+                  <li>
+                    <img src="/assets/images/footer/map-pin.svg" alt="image" />
+                    <p>г. Ташкент, Мирабадский район, Авлие-Ота 3</p>
+                  </li>
+                  <li>
+                    <img
+                      src="/assets/images/footer/envelope-simple.svg"
+                      alt="image"
+                    />
+                    <a href="mailto:spetsialist.uz@gmail.com"
+                      >spetsialist.uz@gmail.com</a
+                    >
+                  </li>
+                  <li>
+                    <img src="/assets/images/footer/phone.svg" alt="image" />
+                    <a href="tel:+998977009217">+99897 700 92 17</a>
+                  </li>
+                  <li>
+                    <img src="/assets/images/footer/phone.svg" alt="image" />
+                    <a href="tel:+998997009217">+99899 700 92 17</a>
+                  </li>
+                </ul>
+
+                <div class="develop-wrapper">
+                  <p>Spetsialist • Ташкент © 2025</p>
+                  <p>
+                    Сайт разработала студия
+                    <a href="https://webline.uz">Webline</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3 mt-5">
+              <div class="footer-item">
+                <h4>Ссылка</h4>
+                <ul>
+                  <li>
+                    <a href="/assets/pages/about-us.html">О нас</a>
+                  </li>
+                  <li>
+                    <a href="/assets/pages/course.html">Курсы</a>
+                  </li>
+                  <li>
+                    <a href="/assets/pages/sertificates.html">Сертификаты</a>
+                  </li>
+                  <li>
+                    <a href="/assets/pages/testimonials.html">Отзывы</a>
+                  </li>
+                  <li>
+                    <a href="/assets/pages/contacts.html">Контакты</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3 mt-5">
+              <div class="footer-item">
+                <h4>Соцсети</h4>
+                <ul>
+                  <li>
+                    <a href="#">Telegram</a>
+                  </li>
+                  <li>
+                    <a href="#">Instagram</a>
+                  </li>
+                  <li>
+                    <a href="#">Youtube</a>
+                  </li>
+                  <li>
+                    <a href="#">Facebook</a>
+                  </li>
+                  <li>
+                    <a href="#">Threeds</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3 mt-5">
+              <div class="footer-item">
+                <div class="form-header">
+                  <h4>Оставьте свои данные</h4>
+                  <p>И наши менеджеры свяжутся с вами скоро</p>
+                </div>
+                <form id="application-form" novalidate>
+                  <div class="form-group">
+                    <input type="text" id="name" placeholder="Имя" required />
+                    <div class="error-text" id="name-error"></div>
+                  </div>
+
+                  <div class="form-group phone-group">
+                    <input
+                      type="tel"
+                      id="phone"
+                      class="phone-input"
+                      placeholder="Телефон"
+                      required
+                    />
+                  </div>
+                  <div class="error-text" id="phone-error"></div>
+
+                  <div class="form-group">
+                    <input
+                      type="email"
+                      id="email"
+                      placeholder="Эл.почта"
+                      required
+                    />
+                    <div class="error-text" id="email-error"></div>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="btn contact-btn"
+                    id="contact-btn"
+                  >
+                    Отправить заявку
+                  </button>
+                </form>
+                <div class="develop-wrapper develop-wrapper-mobile">
+                  <p>Spetsialist • Ташкент © 2025</p>
+                  <p>
+                    Сайт разработала студия
+                    <a href="https://webline.uz">Webline</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="contact-modal hidden" id="contact-modal">
+      <div class="modal-header">
+        <div class="modal-header-title">
+          <h3>Свяжитесь с нами</h3>
+          <p>Наши менеджеры скоро с вам свяжутся</p>
+        </div>
+        <button class="btn close-btn" id="close-btn">
+          <img src="/assets/images/x.svg" alt="image" />
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="form-group">
+            <input
+              class="form-control"
+              name="last-name"
+              id="last-name"
+              type="text"
+              placeholder="Фамилия*"
+            />
+          </div>
+          <div class="form-group">
+            <input
+              class="form-control"
+              name="first-name"
+              id="first-name"
+              type="text"
+              placeholder="Имя*"
+            />
+          </div>
+          <div class="form-group">
+            <input
+              class="form-control"
+              type="tel"
+              name="phone-number"
+              id="phone-number"
+              placeholder="Номер телефона*"
+            />
+          </div>
+          <div class="form-group">
+            <input
+              class="form-control"
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Эл.почта"
+            />
+          </div>
+          <div class="form-group">
+            <textarea
+              class="form-control"
+              name="message"
+              id="message"
+              placeholder="Сообщение"
+            ></textarea>
+          </div>
+
+          <button class="btn send-btn">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="overlay"></div>
+
+    <!-- Fancy box js -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js"></script>
+
+    <!-- intltelinput js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js"></script>
+
+    <!-- Glider js -->
+    <script src="/assets/js/glider.js"></script>
+
+    <!-- Bootstrap Bundle JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://code.jquery.com/jquery-3.1.1.slim.min.js"></script>
+    <script src="https://cdn.rawgit.com/JacobLett/bootstrap4-latest/master/bootstrap-4-latest.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/assets/js/script.js"></script>
+  </body>
+</html>
